@@ -28,8 +28,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guimartinsa&layout=compact&langs_count=8&theme=vue-dark&locale=pt-br&cache_seconds=1800" alt="Linguagens mais usadas" />
 </p>
 
-> Se os cards não carregarem de primeira, atualize a página após alguns segundos (o serviço pode ficar temporariamente indisponível).
-
 ### 🚀 Tecnologias
 
 <p align="center">
