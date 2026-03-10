@@ -23,10 +23,12 @@
 
 ### 📊 Estatísticas
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=guimartinsa&show_icons=true&theme=vue-dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guimartinsa&layout=compact&langs_count=7&theme=vue-dark" alt="Linguagens mais usadas" /> 
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=guimartinsa&show_icons=true&theme=vue-dark&include_all_commits=true&count_private=true&rank_icon=github&locale=pt-br&cache_seconds=1800" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guimartinsa&layout=compact&langs_count=8&theme=vue-dark&locale=pt-br&cache_seconds=1800" alt="Linguagens mais usadas" />
+</p>
+
+> Se os cards não carregarem de primeira, atualize a página após alguns segundos (o serviço pode ficar temporariamente indisponível).
 
 ### 🚀 Tecnologias
 
